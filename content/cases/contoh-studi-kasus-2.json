@@ -1,0 +1,87 @@
+{
+  "order": 6,
+  "slug": "contoh-studi-kasus-2",
+  "img": "/assets/img/d07.jpg",
+  "cats": [
+    "paid"
+  ],
+  "icon": "drop",
+  "chart": {
+    "bars": [
+      18,
+      26,
+      34,
+      42,
+      52,
+      62
+    ]
+  },
+  "industry": {
+    "id": "Industri contoh",
+    "en": "Sample industry"
+  },
+  "title": {
+    "id": "Judul studi kasus dummy: toko online F&B",
+    "en": "Dummy case study: F&B online store"
+  },
+  "summary": {
+    "id": "Ringkasan studi kasus dummy. Ganti dengan cerita proyek asli.",
+    "en": "Dummy case-study summary. Replace it with the real project story."
+  },
+  "services": [
+    "Google Ads"
+  ],
+  "duration": {
+    "id": "3 bulan",
+    "en": "3 months"
+  },
+  "metrics": [
+    {
+      "v": "00%",
+      "l": {
+        "id": "Metrik contoh 1",
+        "en": "Sample metric 1"
+      }
+    },
+    {
+      "v": "00x",
+      "l": {
+        "id": "Metrik contoh 2",
+        "en": "Sample metric 2"
+      }
+    },
+    {
+      "v": "000",
+      "l": {
+        "id": "Metrik contoh 3",
+        "en": "Sample metric 3"
+      }
+    }
+  ],
+  "challenge": {
+    "id": "Tuliskan tantangan klien di sini.",
+    "en": "Describe the client's challenge here."
+  },
+  "strategy": {
+    "id": [
+      "Langkah strategi contoh 1",
+      "Langkah strategi contoh 2",
+      "Langkah strategi contoh 3"
+    ],
+    "en": [
+      "Sample strategy step 1",
+      "Sample strategy step 2",
+      "Sample strategy step 3"
+    ]
+  },
+  "results": {
+    "id": [
+      "Hasil contoh 1",
+      "Hasil contoh 2"
+    ],
+    "en": [
+      "Sample result 1",
+      "Sample result 2"
+    ]
+  }
+}

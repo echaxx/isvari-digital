@@ -1,0 +1,101 @@
+{
+  "order": 2,
+  "slug": "business-coaching",
+  "img": "/assets/img/d03.jpg",
+  "cats": [
+    "paid"
+  ],
+  "g": "linear-gradient(150deg,#3a3d37,#111310)",
+  "icon": "target",
+  "chart": {
+    "bars": [
+      62,
+      54,
+      46,
+      38,
+      31,
+      26
+    ]
+  },
+  "industry": {
+    "id": "Business Coaching",
+    "en": "Business Coaching"
+  },
+  "title": {
+    "id": "7.000+ leads, CPA turun ~51%",
+    "en": "7,000+ leads, CPA cut ~51%"
+  },
+  "summary": {
+    "id": "Akuisisi tersegmentasi dengan dana Meta Ads Rp 2,5 M yang dikelola, sambil terus menurunkan biaya per pendaftar.",
+    "en": "Segmented acquisition across Rp 2.5B in managed Meta spend while steadily lowering cost per registrant."
+  },
+  "services": [
+    "Meta Ads"
+  ],
+  "duration": {
+    "id": "Retainer bulanan",
+    "en": "Monthly retainer"
+  },
+  "metrics": [
+    {
+      "v": {
+        "id": "7.000+",
+        "en": "7,000+"
+      },
+      "l": {
+        "id": "Leads pendaftar",
+        "en": "Registrant leads"
+      }
+    },
+    {
+      "v": {
+        "id": "~51%",
+        "en": "~51%"
+      },
+      "l": {
+        "id": "Penurunan CPA",
+        "en": "Lower CPA"
+      }
+    },
+    {
+      "v": {
+        "id": "Rp 2,5 M",
+        "en": "Rp 2.5B"
+      },
+      "l": {
+        "id": "Dana Meta Ads dikelola",
+        "en": "Meta spend managed"
+      }
+    }
+  ],
+  "challenge": {
+    "id": "Brand business coaching ini ingin menambah pendaftar program secara konsisten. Tantangannya: menjaga biaya per pendaftar tetap turun saat anggaran iklan terus dinaikkan.",
+    "en": "This business coaching brand wanted a steady flow of program registrants. The challenge: keep cost per registrant falling while ad budgets kept scaling up."
+  },
+  "strategy": {
+    "id": [
+      "Segmentasi audiens berdasarkan tahap funnel",
+      "Pengujian materi iklan dan pesan secara rutin",
+      "Alokasi budget ke segmen dengan biaya per pendaftar terendah",
+      "Laporan performa transparan setiap bulan"
+    ],
+    "en": [
+      "Audience segmentation by funnel stage",
+      "Continuous creative and messaging tests",
+      "Budget shifted toward the lowest cost-per-registrant segments",
+      "Transparent monthly performance reporting"
+    ]
+  },
+  "results": {
+    "id": [
+      "7.000+ leads pendaftar",
+      "Biaya per akuisisi (CPA) turun sekitar 51%",
+      "Rp 2,5 M dana Meta Ads dikelola"
+    ],
+    "en": [
+      "7,000+ registrant leads",
+      "Cost per acquisition (CPA) cut by ~51%",
+      "Rp 2.5B in Meta spend managed"
+    ]
+  }
+}

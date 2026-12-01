@@ -1,0 +1,176 @@
+i18n:
+  default: id
+  locales:
+    - code: id
+      label: Indonesia
+    - code: en
+      label: English
+
+media:
+  input: assets/img
+  output: /assets/img
+
+components:
+  cover:
+    name: img
+    label: Gambar sampul
+    type: image
+  gradient:
+    name: g
+    label: Warna gradasi kartu (opsional)
+    type: string
+  icon:
+    name: icon
+    label: Ikon
+    type: select
+    options:
+      values: [health, target, drop, car, paid, seo, social, web, ai]
+
+content:
+  - name: posts
+    label: Artikel Blog
+    type: collection
+    path: content/posts
+    filename: "{fields.slug}.json"
+    i18n:
+      scheme: fields
+    view:
+      primary: title
+      fields: [title, cat, date]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Judul
+        type: string
+        localized: true
+        required: true
+      - name: slug
+        label: Slug (alamat URL, huruf kecil-pakai-strip)
+        type: string
+        required: true
+      - name: cat
+        label: Kategori
+        type: select
+        options:
+          values:
+            - { value: paid, label: Iklan Berbayar }
+            - { value: seo, label: SEO & Pencarian AI }
+            - { value: social, label: Media Sosial }
+            - { value: web, label: Web & AI }
+      - name: date
+        label: Tanggal
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: mins
+        label: Lama baca (menit)
+        type: number
+      - component: cover
+      - name: excerpt
+        label: Ringkasan
+        type: text
+        localized: true
+      - name: body
+        label: Isi artikel
+        type: rich-text
+        localized: true
+      - component: icon
+      - component: gradient
+
+  - name: cases
+    label: Studi Kasus
+    type: collection
+    path: content/cases
+    filename: "{fields.slug}.json"
+    i18n:
+      scheme: fields
+    view:
+      primary: title
+      fields: [title, industry, order]
+      sort: [order]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: order
+        label: Urutan tampil (1 = paling depan)
+        type: number
+      - name: title
+        label: Judul (hasil utama)
+        type: string
+        localized: true
+        required: true
+      - name: slug
+        label: Slug (alamat URL, huruf kecil-pakai-strip)
+        type: string
+        required: true
+      - name: industry
+        label: Industri
+        type: string
+        localized: true
+      - name: cats
+        label: Kategori
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: paid, label: Iklan Berbayar }
+            - { value: seo, label: SEO & Pencarian AI }
+            - { value: social, label: Media Sosial }
+            - { value: web, label: Web & AI }
+      - component: cover
+      - name: summary
+        label: Ringkasan
+        type: text
+        localized: true
+      - name: services
+        label: Layanan
+        type: string
+        list: true
+      - name: duration
+        label: Durasi
+        type: string
+        localized: true
+      - name: metrics
+        label: Angka hasil (yang pertama tampil di kartu)
+        type: object
+        list: true
+        fields:
+          - name: v
+            label: Angka
+            type: string
+            localized: true
+          - name: l
+            label: Keterangan
+            type: string
+            localized: true
+      - name: challenge
+        label: Tantangan
+        type: text
+        localized: true
+      - name: strategy
+        label: Strategi
+        type: string
+        list: true
+        localized: true
+      - name: results
+        label: Hasil
+        type: string
+        list: true
+        localized: true
+      - component: icon
+      - component: gradient
+      - name: chart
+        label: Grafik dekorasi (opsional)
+        type: object
+        fields:
+          - name: line
+            label: Titik garis (contoh 0,62 40,58 200,6)
+            type: string
+          - name: bars
+            label: Tinggi batang (0-70)
+            type: number
+            list: true

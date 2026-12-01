@@ -1,0 +1,20 @@
+{
+  "slug": "elemen-landing-page",
+  "img": "/assets/img/d11.jpg",
+  "cat": "web",
+  "date": "2026-09-30",
+  "mins": 4,
+  "g": "linear-gradient(150deg,#86a995,#3d6b57)",
+  "title": {
+    "id": "7 elemen landing page yang bikin pengunjung jadi pelanggan",
+    "en": "7 landing page elements that turn visitors into customers"
+  },
+  "excerpt": {
+    "id": "Landing page adalah tempat iklan Anda berubah jadi penjualan. Pastikan tujuh elemen penting ini sudah ada.",
+    "en": "Your landing page is where ads become sales. Make sure these seven essential elements are in place."
+  },
+  "body": {
+    "id": "Banyak bisnis fokus ke iklan, tapi lupa bahwa keputusan beli terjadi di landing page. Berikut tujuh elemen yang selalu kami pastikan ada.\n\n-   **Headline yang jelas:** sebutkan manfaat utama dalam satu kalimat.\n-   **Satu tombol aksi utama:** jangan bingungkan pengunjung dengan banyak pilihan.\n-   **Bukti sosial:** angka hasil, logo klien, atau ulasan.\n-   **Kecepatan:** halaman harus terbuka dalam hitungan detik, terutama di HP.\n-   **Tampilan mobile:** sebagian besar pengunjung datang dari ponsel.\n-   **Form singkat:** minta data seperlunya saja.\n-   **Pelacakan konversi:** agar Anda tahu iklan mana yang benar-benar menghasilkan.\n\n## Mulai dari yang paling berdampak\n\nJika waktu terbatas, perbaiki kecepatan dan tombol aksi lebih dulu. Dua hal ini biasanya memberi kenaikan konversi paling cepat.",
+    "en": "Many businesses focus on ads but forget that the buying decision happens on the landing page. Here are seven elements we always make sure are there.\n\n-   **A clear headline:** state the main benefit in one sentence.\n-   **One primary call to action:** don't confuse visitors with too many choices.\n-   **Social proof:** result numbers, client logos, or reviews.\n-   **Speed:** the page should load in seconds, especially on mobile.\n-   **Mobile-first layout:** most visitors arrive on their phones.\n-   **A short form:** ask only for what you need.\n-   **Conversion tracking:** so you know which ads actually deliver.\n\n## Start with the highest impact\n\nIf time is tight, fix speed and the call to action first. These two usually give the fastest conversion lift."
+  }
+}

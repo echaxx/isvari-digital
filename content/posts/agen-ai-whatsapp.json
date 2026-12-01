@@ -1,0 +1,21 @@
+{
+  "slug": "agen-ai-whatsapp",
+  "img": "/assets/img/d12.jpg",
+  "cat": "web",
+  "date": "2026-09-16",
+  "mins": 4,
+  "g": "linear-gradient(150deg,#1f6b52,#0b2f23)",
+  "icon": "ai",
+  "title": {
+    "id": "Agen AI WhatsApp: kapan bisnis Anda membutuhkannya?",
+    "en": "WhatsApp AI agents: when does your business need one?"
+  },
+  "excerpt": {
+    "id": "Chat pelanggan menumpuk dan tim kewalahan? Agen AI WhatsApp bisa membantu, asal dipakai di situasi yang tepat.",
+    "en": "Customer chats piling up and your team overwhelmed? A WhatsApp AI agent can help, if used in the right situations."
+  },
+  "body": {
+    "id": "WhatsApp adalah channel utama banyak bisnis di Indonesia. Saat jumlah chat terus bertambah, respons yang lambat bisa membuat calon pelanggan pergi.\n\n## Tanda Anda butuh agen AI\n\n-   Banyak pertanyaan yang sama diulang setiap hari (harga, jadwal, lokasi).\n-   Chat masuk di luar jam kerja tidak terbalas.\n-   Tim menghabiskan banyak waktu untuk menyalin data ke sistem lain.\n\n## Apa yang bisa dilakukan agen AI?\n\nAgen AI bisa menjawab pertanyaan umum berdasarkan dokumen bisnis Anda (teknologi RAG), mencatat data pelanggan, lalu meneruskan percakapan penting ke tim manusia.\n\n## Mulai dari yang kecil\n\nPilih satu alur yang paling sering terjadi, otomatiskan, lalu ukur hasilnya. Setelah berjalan baik, baru perluas ke alur lain dengan otomasi seperti n8n.",
+    "en": "WhatsApp is the main channel for many businesses in Indonesia. As chat volume grows, slow replies can drive potential customers away.\n\n## Signs you need an AI agent\n\n-   The same questions repeat every day (pricing, schedules, location).\n-   Chats outside business hours go unanswered.\n-   Your team spends hours copying data into other systems.\n\n## What can an AI agent do?\n\nAn AI agent can answer common questions based on your business documents (RAG technology), record customer details, and hand important conversations to your human team.\n\n## Start small\n\nPick the single most frequent flow, automate it, and measure the results. Once it works well, expand to other flows with automations such as n8n."
+  }
+}

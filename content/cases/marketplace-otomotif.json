@@ -1,0 +1,102 @@
+{
+  "order": 4,
+  "slug": "marketplace-otomotif",
+  "img": "/assets/img/d02.jpg",
+  "cats": [
+    "paid"
+  ],
+  "g": "linear-gradient(150deg,#86a995,#3d6b57)",
+  "icon": "car",
+  "chart": {
+    "bars": [
+      22,
+      32,
+      40,
+      50,
+      58,
+      66
+    ]
+  },
+  "industry": {
+    "id": "Marketplace Otomotif",
+    "en": "Automotive Marketplace"
+  },
+  "title": {
+    "id": "Rp 1,2 M dikelola, QLR 40–50%",
+    "en": "Rp 1.2B managed, 40–50% QLR"
+  },
+  "summary": {
+    "id": "Membangun model akuisisi ganda B2B/B2C di Meta & Google untuk menyeimbangkan permintaan dan pasokan kendaraan.",
+    "en": "Built a dual B2B/B2C acquisition model across Meta & Google, balancing vehicle demand and supply."
+  },
+  "services": [
+    "Meta Ads",
+    "Google Ads"
+  ],
+  "duration": {
+    "id": "Retainer bulanan",
+    "en": "Monthly retainer"
+  },
+  "metrics": [
+    {
+      "v": {
+        "id": "Rp 1,2 M",
+        "en": "Rp 1.2B"
+      },
+      "l": {
+        "id": "Dana iklan dikelola",
+        "en": "Ad spend managed"
+      }
+    },
+    {
+      "v": {
+        "id": "40–50%",
+        "en": "40–50%"
+      },
+      "l": {
+        "id": "Qualified lead rate",
+        "en": "Qualified lead rate"
+      }
+    },
+    {
+      "v": {
+        "id": "B2B + B2C",
+        "en": "B2B + B2C"
+      },
+      "l": {
+        "id": "Model akuisisi",
+        "en": "Acquisition model"
+      }
+    }
+  ],
+  "challenge": {
+    "id": "Marketplace otomotif membutuhkan dua sisi sekaligus: penjual kendaraan (pasokan) dan pembeli (permintaan). Kalau salah satu timpang, marketplace tidak berjalan.",
+    "en": "An automotive marketplace needs both sides at once: vehicle sellers (supply) and buyers (demand). If either side lags, the marketplace stalls."
+  },
+  "strategy": {
+    "id": [
+      "Kampanye terpisah untuk B2B (pasokan) dan B2C (permintaan)",
+      "Kombinasi Meta Ads dan Google Ads sesuai niat pencarian",
+      "Penyesuaian budget untuk menyeimbangkan kedua sisi",
+      "Fokus pada kualitas lead, bukan sekadar jumlah"
+    ],
+    "en": [
+      "Separate campaigns for B2B (supply) and B2C (demand)",
+      "Meta Ads and Google Ads matched to search intent",
+      "Budget rebalancing to keep both sides healthy",
+      "Focus on lead quality, not just volume"
+    ]
+  },
+  "results": {
+    "id": [
+      "Rp 1,2 M dana iklan dikelola",
+      "Qualified lead rate 40–50%",
+      "Model akuisisi ganda B2B/B2C yang seimbang"
+    ],
+    "en": [
+      "Rp 1.2B in ad spend managed",
+      "40–50% qualified lead rate",
+      "A balanced dual B2B/B2C acquisition model"
+    ]
+  }
+}

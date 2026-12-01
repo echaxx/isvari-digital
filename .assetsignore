@@ -1,6 +1,12 @@
 .git/
+.gitignore
 wrangler.jsonc
 README.md
 .nojekyll
 node_modules/
 .wrangler/
+.pages.yml
+content/
+scripts/
+package.json
+package-lock.json

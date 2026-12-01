@@ -1,0 +1,96 @@
+{
+  "order": 1,
+  "slug": "laboratorium-medis",
+  "img": "/assets/img/d10.jpg",
+  "cats": [
+    "seo"
+  ],
+  "g": "linear-gradient(150deg,#2a8466,#0d3a2b)",
+  "icon": "health",
+  "chart": {
+    "line": "0,62 30,58 60,52 90,44 120,36 150,22 200,6"
+  },
+  "industry": {
+    "id": "Kesehatan · Laboratorium Medis",
+    "en": "Healthcare · Medical Lab"
+  },
+  "title": {
+    "id": "5,34 jt impresi, 62 rb klik",
+    "en": "5.34M impressions, 62k clicks"
+  },
+  "summary": {
+    "id": "Membangun fondasi organik yang menjadikan klinik ini sumber teratas yang direkomendasikan AI untuk pencarian kesehatan dalam 6 bulan.",
+    "en": "Built an organic foundation that turned the clinic into a top AI-recommended source for health queries in 6 months."
+  },
+  "services": [
+    "SEO",
+    "AEO",
+    "GEO"
+  ],
+  "duration": {
+    "id": "6 bulan",
+    "en": "6 months"
+  },
+  "metrics": [
+    {
+      "v": {
+        "id": "5,34 jt",
+        "en": "5.34M"
+      },
+      "l": {
+        "id": "Impresi pencarian",
+        "en": "Search impressions"
+      }
+    },
+    {
+      "v": {
+        "id": "62 rb",
+        "en": "62k"
+      },
+      "l": {
+        "id": "Klik dari pencarian",
+        "en": "Clicks from search"
+      }
+    },
+    {
+      "v": {
+        "id": "6 bln",
+        "en": "6 mo"
+      },
+      "l": {
+        "id": "Menjadi rujukan AI",
+        "en": "To AI-recommended source"
+      }
+    }
+  ],
+  "challenge": {
+    "id": "Pasien makin sering mencari informasi kesehatan lewat Google dan asisten AI seperti ChatGPT. Laboratorium ini butuh visibilitas organik yang kuat agar muncul, dan dipercaya, saat orang mencari layanan tes kesehatan.",
+    "en": "Patients increasingly look up health information on Google and AI assistants like ChatGPT. The lab needed strong organic visibility to appear, and be trusted, whenever people searched for health testing."
+  },
+  "strategy": {
+    "id": [
+      "Audit SEO teknis dan perbaikan struktur website",
+      "Konten edukasi kesehatan yang menjawab pertanyaan pasien",
+      "Schema markup agar informasi mudah dipahami mesin pencari & AI",
+      "Optimasi AEO/GEO supaya dikutip ChatGPT, Perplexity & Google AI Overviews"
+    ],
+    "en": [
+      "Technical SEO audit and site structure fixes",
+      "Health education content answering real patient questions",
+      "Schema markup so search engines & AI understand the information",
+      "AEO/GEO optimization to get cited by ChatGPT, Perplexity & Google AI Overviews"
+    ]
+  },
+  "results": {
+    "id": [
+      "5,34 juta impresi pencarian",
+      "62 ribu klik ke website",
+      "Menjadi sumber teratas yang direkomendasikan AI untuk pencarian kesehatan dalam 6 bulan"
+    ],
+    "en": [
+      "5.34M search impressions",
+      "62k clicks to the website",
+      "Became a top AI-recommended source for health queries within 6 months"
+    ]
+  }
+}

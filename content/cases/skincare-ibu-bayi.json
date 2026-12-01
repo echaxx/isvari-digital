@@ -1,0 +1,96 @@
+{
+  "order": 3,
+  "slug": "skincare-ibu-bayi",
+  "img": "/assets/img/d01.jpg",
+  "cats": [
+    "paid",
+    "social"
+  ],
+  "g": "linear-gradient(150deg,#ddb06f,#a8742f)",
+  "icon": "drop",
+  "chart": {
+    "line": "0,62 40,58 80,52 105,34 128,6 150,36 200,46"
+  },
+  "industry": {
+    "id": "Skincare Ibu & Bayi",
+    "en": "Mom & Baby Skincare"
+  },
+  "title": {
+    "id": "ROAS puncak ~6x",
+    "en": "~6x peak ROAS"
+  },
+  "summary": {
+    "id": "Mengembangkan TikTok Ads sebagai channel penjualan baru selama puncak Ramadan–Lebaran dengan 2.500+ produk terjual.",
+    "en": "Scaled TikTok Ads as a new sales channel through the Ramadan–Lebaran peak with 2,500+ products sold."
+  },
+  "services": [
+    "TikTok Ads",
+    "Social Commerce"
+  ],
+  "duration": {
+    "id": "Musim Ramadan–Lebaran",
+    "en": "Ramadan–Lebaran season"
+  },
+  "metrics": [
+    {
+      "v": {
+        "id": "~6x",
+        "en": "~6x"
+      },
+      "l": {
+        "id": "ROAS puncak",
+        "en": "Peak ROAS"
+      }
+    },
+    {
+      "v": {
+        "id": "2.500+",
+        "en": "2,500+"
+      },
+      "l": {
+        "id": "Produk terjual",
+        "en": "Products sold"
+      }
+    },
+    {
+      "v": {
+        "id": "1",
+        "en": "1"
+      },
+      "l": {
+        "id": "Channel penjualan baru",
+        "en": "New sales channel"
+      }
+    }
+  ],
+  "challenge": {
+    "id": "Brand skincare ibu & bayi ini ingin membuka TikTok sebagai channel penjualan baru, tepat saat musim belanja tersibuk: Ramadan hingga Lebaran.",
+    "en": "This mom & baby skincare brand wanted to open TikTok as a new sales channel, right at the busiest shopping season: Ramadan through Lebaran."
+  },
+  "strategy": {
+    "id": [
+      "Membangun TikTok Ads sebagai channel penjualan dari awal",
+      "Konten video pendek yang relevan dengan momen Ramadan",
+      "Menaikkan budget bertahap mengikuti puncak permintaan",
+      "Optimasi harian berdasarkan ROAS"
+    ],
+    "en": [
+      "Set up TikTok Ads as a sales channel from scratch",
+      "Short-form video content tied to the Ramadan moment",
+      "Budget scaled in step with peak demand",
+      "Daily optimization based on ROAS"
+    ]
+  },
+  "results": {
+    "id": [
+      "ROAS puncak sekitar 6x",
+      "2.500+ produk terjual",
+      "TikTok menjadi channel penjualan baru"
+    ],
+    "en": [
+      "~6x peak ROAS",
+      "2,500+ products sold",
+      "TikTok established as a new sales channel"
+    ]
+  }
+}

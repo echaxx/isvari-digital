@@ -1,0 +1,11 @@
+{
+  "name": "isvari-digital",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-content.mjs"
+  },
+  "devDependencies": {
+    "marked": "^15.0.0"
+  }
+}

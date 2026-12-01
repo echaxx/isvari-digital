@@ -1,0 +1,19 @@
+{
+  "slug": "contoh-artikel-2",
+  "img": "/assets/img/d08.jpg",
+  "cat": "seo",
+  "date": "2026-09-12",
+  "mins": 4,
+  "title": {
+    "id": "Judul dummy: riset kata kunci untuk bisnis lokal",
+    "en": "Dummy title: keyword research for local businesses"
+  },
+  "excerpt": {
+    "id": "Ringkasan artikel dummy. Ganti dengan ringkasan artikel asli.",
+    "en": "Dummy article summary. Replace it with the real summary."
+  },
+  "body": {
+    "id": "Ini adalah artikel dummy sebagai contoh tata letak. Ganti teks ini dengan isi artikel asli.\n\n## Subjudul contoh\n\nParagraf contoh untuk menunjukkan tampilan teks panjang di halaman artikel. Tambahkan poin, data, dan contoh nyata di sini.\n\n> “Kutipan contoh: tuliskan insight utama artikel di sini agar mudah diingat pembaca.”\n\n## Subjudul contoh kedua\n\n-   Poin contoh pertama\n-   Poin contoh kedua\n-   Poin contoh ketiga",
+    "en": "This is a dummy article used as a layout example. Replace this text with the real article.\n\n## Sample subheading\n\nSample paragraph showing how long-form text looks on the article page. Add points, data, and real examples here.\n\n> “Sample quote: write the article's key insight here so readers remember it.”\n\n## Second sample subheading\n\n-   First sample point\n-   Second sample point\n-   Third sample point"
+  }
+}

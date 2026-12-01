@@ -1,0 +1,20 @@
+{
+  "slug": "apa-itu-aeo-geo",
+  "img": "/assets/img/d09.jpg",
+  "cat": "seo",
+  "date": "2026-11-10",
+  "mins": 6,
+  "g": "linear-gradient(150deg,#2a8466,#0d3a2b)",
+  "title": {
+    "id": "Apa itu AEO & GEO? Cara agar brand Anda dikutip ChatGPT",
+    "en": "What are AEO & GEO? How to get your brand cited by ChatGPT"
+  },
+  "excerpt": {
+    "id": "Pencarian kini tidak hanya di Google. Pelajari cara agar brand Anda muncul di jawaban ChatGPT, Perplexity, dan Google AI Overviews.",
+    "en": "Search is no longer just Google. Learn how to make your brand appear in answers from ChatGPT, Perplexity, and Google AI Overviews."
+  },
+  "body": {
+    "id": "Semakin banyak orang bertanya langsung ke asisten AI, bukan lagi mengetik kata kunci di Google. Artinya, brand Anda perlu dikenali dan dikutip oleh AI, bukan hanya ranking di halaman pertama.\n\n## SEO, AEO, dan GEO: apa bedanya?\n\n-   **SEO** (Search Engine Optimization): agar website ranking di hasil pencarian Google.\n-   **AEO** (Answer Engine Optimization): agar konten Anda dipilih sebagai jawaban langsung, misalnya di featured snippet.\n-   **GEO** (Generative Engine Optimization): agar brand Anda disebut dan dikutip oleh AI generatif seperti ChatGPT dan Perplexity.\n\n## 3 langkah awal yang bisa Anda lakukan\n\n**1\\. Jawab pertanyaan nyata.** Tulis konten yang menjawab pertanyaan pelanggan secara jelas dan ringkas di paragraf pertama.\n\n**2\\. Pakai schema markup.** Data terstruktur membantu mesin pencari dan AI memahami siapa Anda, apa layanan Anda, dan di mana lokasi Anda.\n\n**3\\. Bangun otoritas.** AI cenderung mengutip sumber yang sering disebut situs lain yang terpercaya. Liputan media, direktori industri, dan kolaborasi konten sangat membantu.\n\n> SEO yang kuat tetap menjadi fondasi. AEO dan GEO adalah lapisan berikutnya agar brand Anda tetap terlihat di era pencarian AI.",
+    "en": "More and more people ask AI assistants directly instead of typing keywords into Google. That means your brand needs to be recognized and cited by AI, not just ranked on page one.\n\n## SEO, AEO, and GEO: what's the difference?\n\n-   **SEO** (Search Engine Optimization): getting your website to rank in Google results.\n-   **AEO** (Answer Engine Optimization): getting your content picked as the direct answer, such as a featured snippet.\n-   **GEO** (Generative Engine Optimization): getting your brand mentioned and cited by generative AI like ChatGPT and Perplexity.\n\n## 3 first steps you can take\n\n**1\\. Answer real questions.** Write content that answers customer questions clearly and concisely in the first paragraph.\n\n**2\\. Use schema markup.** Structured data helps search engines and AI understand who you are, what you offer, and where you are.\n\n**3\\. Build authority.** AI tends to cite sources that other trusted sites mention often. Media coverage, industry directories, and content collaborations all help.\n\n> Strong SEO is still the foundation. AEO and GEO are the next layer that keeps your brand visible in the age of AI search."
+  }
+}
