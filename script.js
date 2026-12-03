@@ -333,15 +333,15 @@ form.addEventListener("submit", (e) => {
     $("#formFields").hidden = true;
     $("#formDone").hidden = false;
   };
-  if (navigator.sendBeacon && navigator.sendBeacon(LEAD_FORM_URL, data)) return done();
+  const mailFallback = () => {
+    const subject = encodeURIComponent(`${msg("subject")}${service}`);
+    const body = encodeURIComponent(`${msg("name")}: ${name}\nEmail: ${email}\n${msg("service")}: ${service}\n\n${form.message.value}`);
+    window.location.href = `mailto:hello@isvari.digital?subject=${subject}&body=${body}`;
+    done();
+  };
   fetch(LEAD_FORM_URL, { method: "POST", mode: "no-cors", body: data })
     .then(done)
-    .catch(() => {
-      const subject = encodeURIComponent(`${msg("subject")}${service}`);
-      const body = encodeURIComponent(`${msg("name")}: ${name}\nEmail: ${email}\n${msg("service")}: ${service}\n\n${form.message.value}`);
-      window.location.href = `mailto:hello@isvari.digital?subject=${subject}&body=${body}`;
-      done();
-    });
+    .catch(() => (navigator.sendBeacon && navigator.sendBeacon(LEAD_FORM_URL, data) ? done() : mailFallback()));
 });
 $("#formReset").addEventListener("click", () => {
   form.reset();
