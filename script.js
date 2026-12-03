@@ -223,7 +223,7 @@ const impacts = [
   { name: "Paid Ads", icon: "ads", desc: "Meta, Google, TikTok & LinkedIn Ads, ad spend up to Rp500M/month.", title: "Cut CPA by", to: 51, prefix: "", suffix: "%", cap: "for a business coaching brand on Meta Ads" },
   { name: "SEO, AEO & GEO", icon: "seo", desc: "Rank on Google and get cited by ChatGPT, Perplexity & AI Overviews.", title: "Search impressions", to: 15, prefix: "", suffix: "M+", cap: "from SEO & AI search" },
   { name: "Social & Content", icon: "social", desc: "Strategy, banners & short-form video for Instagram, TikTok & LinkedIn.", title: "Peak ROAS", to: 6, prefix: "~", suffix: "x", cap: "on TikTok Ads during Ramadan–Lebaran" },
-  { name: "Web & AI", icon: "web", desc: "Fast WordPress sites, WhatsApp AI agents, n8n automations & custom apps.", title: "Projects delivered", to: 50, prefix: "", suffix: "+", cap: "sites, campaigns & automations shipped" },
+  { name: "Web", icon: "web", desc: "Fast WordPress sites and landing pages built to convert.", title: "Projects delivered", to: 50, prefix: "", suffix: "+", cap: "sites & campaigns shipped" },
 ];
 const pills = $("#pills");
 const impactNum = $("#impactNum");
@@ -282,7 +282,7 @@ $$(".filter").forEach((btn) =>
 
 /* Engagement tabs */
 const engageText = [
-  "Fixed-scope projects like a new website, landing page, or AI automation, with a clear timeline and deliverables.",
+  "Fixed-scope projects like a new website or landing page, with a clear timeline and deliverables.",
   "Ongoing ads, SEO, and social media management, with monthly reports and regular optimization.",
   "A full review of your campaigns, website, or search visibility, plus a prioritized action plan.",
 ];

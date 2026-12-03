@@ -61,7 +61,7 @@ const I18N_ID = {
   "why1.h": "Satu kontak",
   "why1.p": "Dari brief sampai laporan, Anda tidak dioper-oper.",
   "why2.h": "Dikerjakan spesialis",
-  "why2.p": "Ads, SEO, web, dan AI punya orangnya masing-masing.",
+  "why2.p": "Ads, SEO, web, dan content punya orangnya masing-masing.",
   "why3.h": "Laporan yang jelas",
   "why3.p": "Kami fokus ke leads, sales, dan ROI.",
   "engage.label": "Cara bekerja sama",
@@ -104,7 +104,7 @@ const I18N_ID = {
  },
  "meta": {
   "title": "Isvari Digital | Partner Pertumbuhan Digital yang Dipimpin Perempuan",
-  "desc": "Isvari Digital adalah agensi digital full-service yang dipimpin perempuan. Iklan berbayar, SEO/AEO/GEO, pengembangan website, konten media sosial, dan otomasi AI yang mengubah anggaran menjadi pertumbuhan terukur."
+  "desc": "Isvari Digital adalah agensi digital full-service yang dipimpin perempuan. Iklan berbayar, SEO/AEO/GEO, pengembangan website, dan konten media sosial yang mengubah anggaran menjadi pertumbuhan terukur."
  },
  "rotator": [
   "Ads",
@@ -180,14 +180,14 @@ const I18N_ID = {
    "cap": "di TikTok Ads saat Ramadan–Lebaran"
   },
   {
-   "name": "Web & AI",
-   "desc": "Website WordPress cepat, AI agent WhatsApp, automation n8n & custom apps.",
+   "name": "Web",
+   "desc": "Website WordPress cepat dan landing page yang siap convert.",
    "title": "Proyek selesai",
-   "cap": "website, campaign & automation yang sudah berjalan"
+   "cap": "website & campaign yang sudah berjalan"
   }
  ],
  "engage": [
-  "Proyek dengan scope tetap seperti website baru, landing page, atau AI automation, dengan timeline dan deliverable yang jelas.",
+  "Proyek dengan scope tetap seperti website baru atau landing page, dengan timeline dan deliverable yang jelas.",
   "Pengelolaan ads, SEO, dan social media secara berkelanjutan, dengan laporan bulanan dan optimasi rutin.",
   "Review menyeluruh untuk campaign, website, atau search visibility Anda, plus action plan sesuai prioritas."
  ],
