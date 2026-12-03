@@ -83,10 +83,10 @@ const bars = (hs) =>
     .map((h, i) => `<rect x="${i * 34 + 4}" y="${70 - h}" width="22" height="${h}" rx="5" style="animation-delay:${i * 0.08}s"/>`)
     .join("")}</svg>`;
 const stories = [
-  { g: "linear-gradient(150deg,#2a8466,#0d3a2b)", icon: "health", big: "5.34M", unit: "search impressions", chart: line("0,62 30,58 60,52 90,44 120,36 150,22 200,6"), tag: "Healthcare · Medical Lab", title: "5.34M impressions, 62k clicks", desc: "Built an organic foundation that turned the lab into a top AI-recommended source for health queries in 6 months." },
-  { g: "linear-gradient(150deg,#3a3d37,#111310)", icon: "target", big: "7,000+", unit: "leads, CPA cut ~51%", chart: bars([62, 54, 46, 38, 31, 26]), tag: "Business Coaching", title: "7,000+ leads, CPA cut ~51%", desc: "Segmented acquisition across Rp 2.5B in managed Meta spend while steadily lowering cost per registrant." },
-  { g: "linear-gradient(150deg,#ddb06f,#a8742f)", icon: "drop", big: "~6x", unit: "peak ROAS on TikTok Ads", chart: line("0,62 40,58 80,52 105,34 128,6 150,36 200,46"), tag: "Mom & Baby Skincare", title: "~6x peak ROAS", desc: "Scaled TikTok Ads as a new sales channel through the Ramadan–Lebaran peak with 2,500+ products sold." },
-  { g: "linear-gradient(150deg,#86a995,#3d6b57)", icon: "car", big: "Rp 1.2B", unit: "managed, 40–50% QLR", chart: bars([22, 32, 40, 50, 58, 66]), tag: "Automotive Marketplace", title: "Rp 1.2B managed, 40–50% QLR", desc: "Built a dual B2B/B2C acquisition model across Meta & Google, balancing vehicle demand and supply." },
+  { g: "linear-gradient(150deg,#2a8466,#0d3a2b)", icon: "health", big: "5.34M", unit: "search impressions", chart: line("0,62 30,58 60,52 90,44 120,36 150,22 200,6"), tag: "Healthcare · Medical Lab", title: "5.34M impressions, 62k clicks", desc: "In 6 months, this lab became a top AI-recommended source for health searches." },
+  { g: "linear-gradient(150deg,#3a3d37,#111310)", icon: "target", big: "7,000+", unit: "leads, CPA cut ~51%", chart: bars([62, 54, 46, 38, 31, 26]), tag: "Business Coaching", title: "7,000+ leads, CPA cut ~51%", desc: "Segmented acquisition with Rp2.5B in Meta Ads spend, while steadily lowering cost per lead." },
+  { g: "linear-gradient(150deg,#ddb06f,#a8742f)", icon: "drop", big: "~6x", unit: "peak ROAS on TikTok Ads", chart: line("0,62 40,58 80,52 105,34 128,6 150,36 200,46"), tag: "Mom & Baby Skincare", title: "Peak ROAS ~6x", desc: "Opened TikTok Ads as a new sales channel during Ramadan–Lebaran, with 2,500+ products sold." },
+  { g: "linear-gradient(150deg,#86a995,#3d6b57)", icon: "car", big: "Rp1.2B", unit: "ad spend, 40–50% QLR", chart: bars([22, 32, 40, 50, 58, 66]), tag: "Automotive Marketplace", title: "Rp1.2B ad spend, QLR 40–50%", desc: "Built dual B2B/B2C acquisition on Meta & Google to balance vehicle demand and supply." },
 ];
 let current = 0;
 const liked = new Set();
@@ -151,10 +151,10 @@ renderStrips();
 
 /* Word slider */
 const slides = [
-  { word: "Leads.", sub: "7,000+ leads generated for a business coaching brand.", ring: 70 },
-  { word: "Sales.", sub: "2,500+ products sold through one Ramadan–Lebaran peak.", ring: 55 },
-  { word: "Reach.", sub: "15M+ search impressions across SEO & AI search.", ring: 85 },
-  { word: "ROI.", sub: "Rp 3.9B+ in ad spend managed with a focus on return.", ring: 95 },
+  { word: "Leads.", sub: "Prospects ready to be contacted.", ring: 70 },
+  { word: "Sales.", sub: "Ads and content that drive purchases.", ring: 55 },
+  { word: "Reach.", sub: "Your brand shows up on Google and in AI answers.", ring: 85 },
+  { word: "ROI.", sub: "Every rupiah of ad spend is tracked.", ring: 95 },
 ];
 const sliderWord = $("#sliderWord");
 const sliderSub = $("#sliderSub");
@@ -220,10 +220,10 @@ const icons = {
   web: '<svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>',
 };
 const impacts = [
-  { name: "Paid Performance", icon: "ads", desc: "Meta, Google, TikTok & LinkedIn Ads, up to Rp 500M/month managed.", title: "Cut CPA by", to: 51, prefix: "", suffix: "%", cap: "for a business coaching brand on Meta Ads" },
-  { name: "SEO, AEO & GEO", icon: "seo", desc: "Rank on Google and get cited by ChatGPT, Perplexity & AI Overviews.", title: "Search impressions", to: 15, prefix: "", suffix: "M+", cap: "earned across SEO & AI-search work" },
+  { name: "Paid Ads", icon: "ads", desc: "Meta, Google, TikTok & LinkedIn Ads, ad spend up to Rp500M/month.", title: "Cut CPA by", to: 51, prefix: "", suffix: "%", cap: "for a business coaching brand on Meta Ads" },
+  { name: "SEO, AEO & GEO", icon: "seo", desc: "Rank on Google and get cited by ChatGPT, Perplexity & AI Overviews.", title: "Search impressions", to: 15, prefix: "", suffix: "M+", cap: "from SEO & AI search" },
   { name: "Social & Content", icon: "social", desc: "Strategy, banners & short-form video for Instagram, TikTok & LinkedIn.", title: "Peak ROAS", to: 6, prefix: "~", suffix: "x", cap: "on TikTok Ads during Ramadan–Lebaran" },
-  { name: "Web & AI Builds", icon: "web", desc: "Fast WordPress sites, WhatsApp AI agents, n8n automations & custom apps.", title: "Projects delivered", to: 50, prefix: "", suffix: "+", cap: "sites, campaigns & automations shipped" },
+  { name: "Web & AI", icon: "web", desc: "Fast WordPress sites, WhatsApp AI agents, n8n automations & custom apps.", title: "Projects delivered", to: 50, prefix: "", suffix: "+", cap: "sites, campaigns & automations shipped" },
 ];
 const pills = $("#pills");
 const impactNum = $("#impactNum");
@@ -282,9 +282,9 @@ $$(".filter").forEach((btn) =>
 
 /* Engagement tabs */
 const engageText = [
-  "Fixed-scope projects such as a new website, landing page, or AI automation, with a clear timeline and deliverables.",
-  "Ongoing management of your ads, SEO, and social channels, with monthly reporting and continuous optimization.",
-  "An expert review of your current campaigns, website, or search visibility, plus a prioritized action plan.",
+  "Fixed-scope projects like a new website, landing page, or AI automation, with a clear timeline and deliverables.",
+  "Ongoing ads, SEO, and social media management, with monthly reports and regular optimization.",
+  "A full review of your campaigns, website, or search visibility, plus a prioritized action plan.",
 ];
 const engageDesc = $("#engageDesc");
 let curEngage = 0;
