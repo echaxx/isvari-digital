@@ -8,74 +8,74 @@ const I18N_ID = {
   "nav.cta": "Konsultasi Gratis",
   "hero.meta1": "50+ proyek selesai",
   "hero.meta2": "Agensi dipimpin perempuan",
-  "hero.l1": "Kami tumbuhkan brand",
-  "hero.l2": "dengan strategi yang tepat,",
+  "hero.l1": "Dari",
+  "hero.l2": "sampai jadi sales.",
   "hero.to": "KE",
   "hero.cta1": "Konsultasi Gratis Sekarang",
   "hero.cta2": "Lihat Layanan",
-  "hero.note": "Konsultasi gratis &amp; respons cepat, setiap hari. <a href=\"#contact\"><b>Mulai sekarang!</b></a>",
+  "hero.note": "Konsultasi gratis. Kami balas cepat, tiap hari.",
   "story.all": "Lihat semua hasil",
   "story.similar": "Mau hasil serupa",
   "slider.lead": "Yang bisa kami tumbuhkan untuk brand Anda:",
   "impact.label": "Dampak nyata",
-  "stat.1": "Dana iklan dikelola",
-  "stat.2": "Impresi pencarian",
-  "stat.3": "ROAS kampanye tertinggi",
+  "stat.1": "Ad spend dikelola",
+  "stat.2": "Search impressions",
+  "stat.3": "Peak ROAS",
   "stat.4": "Pengalaman gabungan",
   "stat.5": "Proyek selesai",
   "marquee.label": "Brand yang pernah kami bantu meraih hasil",
   "svc.kicker": "Layanan kami",
-  "svc.h2": "Lima keahlian.<br /><span class=\"light\">Satu partner pertumbuhan.</span>",
-  "svc.lead": "Setiap channel ditangani spesialis dan dikoordinasikan oleh satu account manager khusus, sehingga strategi Anda tetap terhubung dari klik pertama hingga penjualan.",
-  "svc.btn": "Rencanakan pertumbuhan saya",
-  "acc1.t": "Performance Marketing Berbayar",
-  "acc1.p": "Kampanye full-funnel di Meta, Google, TikTok &amp; LinkedIn Ads. Lead generation dan penjualan dengan dana iklan hingga Rp 500 juta/bulan, plus pengujian berkelanjutan untuk menurunkan CPA dan menaikkan ROAS.",
-  "acc2.p": "SEO teknis dan konten, ditambah optimasi pencarian AI untuk ChatGPT, Perplexity &amp; Google AI Overviews. Schema markup, penguatan otoritas, dan konten yang ranking serta dikutip AI.",
-  "acc3.t": "Pengembangan Website",
-  "acc3.p": "Website WordPress &amp; WooCommerce serta landing page berperforma tinggi, dirancang untuk kecepatan, konversi, dan visibilitas di mesin pencari sejak hari pertama.",
-  "acc4.t": "Media Sosial &amp; Konten",
-  "acc4.p": "Strategi editorial, konten banner dan video pendek, serta pengelolaan channel menyeluruh di Instagram, TikTok &amp; LinkedIn.",
-  "acc4.tag": "Video Pendek",
-  "acc5.t": "Otomasi AI &amp; Solusi Custom",
-  "acc5.p": "Agen AI WhatsApp, asisten pengetahuan berbasis RAG, otomasi alur kerja (n8n), serta aplikasi web dan tools internal custom yang menghemat waktu tim.",
-  "acc5.tag1": "Asisten RAG",
-  "acc5.tag2": "Aplikasi Custom",
+  "svc.h2": "Lima layanan,<br /><span class=\"light\">satu tim.</span>",
+  "svc.lead": "Tiap channel dipegang spesialisnya. Anda cukup bicara dengan satu account manager.",
+  "svc.btn": "Diskusikan kebutuhan saya",
+  "acc1.t": "Paid Performance Marketing",
+  "acc1.p": "Ads di Meta, Google, TikTok, dan LinkedIn untuk cari leads dan sales. Ad spend sampai Rp500 juta/bulan.",
+  "acc2.p": "Supaya brand Anda muncul di Google, dan disebut di ChatGPT, Perplexity, serta AI Overviews.",
+  "acc3.t": "Web Development",
+  "acc3.p": "Website WordPress, toko WooCommerce, dan landing page yang cepat dan siap SEO.",
+  "acc4.t": "Social Media &amp; Content",
+  "acc4.p": "Kami urus strategi, desain, short-form video, dan posting di Instagram, TikTok, dan LinkedIn.",
+  "acc4.tag": "Short-form Video",
+  "acc5.t": "AI Automation &amp; Custom Builds",
+  "acc5.p": "Chatbot WhatsApp, automation n8n, dan custom tools untuk memangkas kerja manual.",
+  "acc5.tag1": "RAG Assistants",
+  "acc5.tag2": "Custom Apps",
   "res.kicker": "Hasil pilihan",
-  "res.h2": "Pertumbuhan yang <span class=\"light\">terukur.</span>",
+  "res.h2": "Hasil <span class=\"light\">kerja kami.</span>",
   "f.all": "Semua",
-  "f.paid": "Iklan Berbayar",
-  "f.seo": "SEO &amp; Pencarian AI",
+  "f.paid": "Paid Ads",
+  "f.seo": "SEO &amp; AI Search",
   "rc1.tag": "Kesehatan · Laboratorium Medis",
-  "rc1.h": "5,34 jt impresi, 62 rb klik",
-  "rc1.p": "Membangun fondasi organik yang menjadikan klinik ini sumber teratas yang direkomendasikan AI untuk pencarian kesehatan dalam 6 bulan.",
+  "rc1.h": "5,34 jt impressions, 62 rb clicks",
+  "rc1.p": "Dalam 6 bulan, lab ini jadi sumber utama yang direkomendasikan AI untuk pencarian kesehatan.",
   "rc2.h": "7.000+ leads, CPA turun ~51%",
-  "rc2.p": "Akuisisi tersegmentasi dengan dana Meta Ads Rp 2,5 M yang dikelola, sambil terus menurunkan biaya per pendaftar.",
+  "rc2.p": "Segmented acquisition dengan ad spend Meta Ads Rp2,5 M, sambil terus menurunkan cost per lead.",
   "rc3.tag": "Skincare Ibu &amp; Bayi",
-  "rc3.h": "ROAS puncak ~6x",
-  "rc3.p": "Mengembangkan TikTok Ads sebagai channel penjualan baru selama puncak Ramadan–Lebaran dengan 2.500+ produk terjual.",
+  "rc3.h": "Peak ROAS ~6x",
+  "rc3.p": "Membuka TikTok Ads sebagai sales channel baru saat Ramadan–Lebaran, dengan 2.500+ produk terjual.",
   "rc4.tag": "Marketplace Otomotif",
-  "rc4.h": "Rp 1,2 M dikelola, QLR 40–50%",
-  "rc4.p": "Membangun model akuisisi ganda B2B/B2C di Meta &amp; Google untuk menyeimbangkan permintaan dan pasokan kendaraan.",
+  "rc4.h": "Rp1,2 M ad spend, QLR 40–50%",
+  "rc4.p": "Membangun dual acquisition B2B/B2C di Meta &amp; Google untuk menyeimbangkan demand dan supply kendaraan.",
   "about.kicker": "Tentang Isvari",
-  "about.h2": "Dibangun oleh perempuan.<br />Digerakkan oleh hasil.",
-  "about.p": "Īśvarī berasal dari bahasa Sanskerta yang berarti <em>\"sang penguasa\"</em>, nama feminin untuk perempuan yang memimpin. Dipimpin oleh account manager dengan pengalaman 2+ tahun di client partnership dan manajemen kampanye, serta didukung spesialis paid media, SEO, web, dan AI.",
-  "why1.h": "Satu Partner Khusus",
-  "why1.p": "Satu account manager menangani proyek Anda dari awal hingga akhir: brief yang jelas, komunikasi lancar, dan laporan rutin, tanpa oper-operan.",
-  "why2.h": "Spesialis, Bukan Generalis",
-  "why2.p": "Setiap channel ditangani spesialis berpengalaman di paid media, SEO, web, atau AI, sehingga kualitas tetap terjaga di semua lini.",
-  "why3.h": "Hasil Nyata, Bukan Sekadar Angka",
-  "why3.p": "Kami mengoptimalkan leads, penjualan, dan ROI, serta melaporkan secara transparan apa yang benar-benar menggerakkan bisnis Anda.",
+  "about.h2": "Agensi digital yang<br />dipimpin perempuan.",
+  "about.p": "Īśvarī, dari bahasa Sanskerta, artinya <em>\"sang penguasa\"</em>. Nama untuk perempuan yang memimpin.",
+  "why1.h": "Satu kontak",
+  "why1.p": "Dari brief sampai laporan, Anda tidak dioper-oper.",
+  "why2.h": "Dikerjakan spesialis",
+  "why2.p": "Ads, SEO, web, dan AI punya orangnya masing-masing.",
+  "why3.h": "Laporan yang jelas",
+  "why3.p": "Kami fokus ke leads, sales, dan ROI.",
   "engage.label": "Cara bekerja sama",
-  "engage.t1": "Berbasis proyek",
-  "engage.t2": "Retainer bulanan",
+  "engage.t1": "Project-based",
+  "engage.t2": "Monthly retainer",
   "engage.t3": "Audit &amp; konsultasi",
   "contact.kicker": "Konsultasi gratis · Respons cepat",
-  "contact.title": "Ayo kembangkan<br />brand Anda.",
+  "contact.title": "Ceritakan<br />brand Anda.",
   "form.label": "Apa yang bisa kami bantu?",
-  "ch.paid": "Iklan Berbayar",
-  "ch.web": "Pengembangan Website",
-  "ch.social": "Sosial &amp; Konten",
-  "ch.ai": "Otomasi AI",
+  "ch.paid": "Paid Ads",
+  "ch.web": "Web Development",
+  "ch.social": "Social &amp; Content",
+  "ch.ai": "AI Automation",
   "form.submit": "Kirim &amp; Jadwalkan Konsultasi",
   "form.thanks": "Terima kasih!",
   "form.donep": "Aplikasi email Anda sedang terbuka dengan pesan untuk hello@isvari.digital. Kami biasanya membalas dengan cepat.",
@@ -90,7 +90,7 @@ const I18N_ID = {
   "rc.more": "Baca studi kasus →",
   "res.all": "Lihat semua studi kasus",
   "bh.kicker": "Dari blog",
-  "bh.h2": "Wawasan <span class=\"light\">terbaru.</span>",
+  "bh.h2": "Artikel <span class=\"light\">terbaru</span>",
   "bh.all": "Lihat semua artikel"
  },
  "ph": {
@@ -110,92 +110,91 @@ const I18N_ID = {
  "rotator": [
   "Ads",
   "SEO",
-  "Konten",
-  "AI"
+  "Content"
  ],
  "stories": [
   {
    "big": "5,34 jt",
-   "unit": "impresi pencarian",
+   "unit": "search impressions",
    "tag": "Kesehatan · Laboratorium Medis",
-   "title": "5,34 jt impresi, 62 rb klik",
-   "desc": "Membangun fondasi organik yang menjadikan klinik ini sumber teratas yang direkomendasikan AI untuk pencarian kesehatan dalam 6 bulan."
+   "title": "5,34 jt impressions, 62 rb clicks",
+   "desc": "Dalam 6 bulan, lab ini jadi sumber utama yang direkomendasikan AI untuk pencarian kesehatan."
   },
   {
    "big": "7.000+",
    "unit": "leads, CPA turun ~51%",
    "tag": "Business Coaching",
    "title": "7.000+ leads, CPA turun ~51%",
-   "desc": "Akuisisi tersegmentasi dengan dana Meta Ads Rp 2,5 M yang dikelola, sambil terus menurunkan biaya per pendaftar."
+   "desc": "Segmented acquisition dengan ad spend Meta Ads Rp2,5 M, sambil terus menurunkan cost per lead."
   },
   {
    "big": "~6x",
-   "unit": "ROAS puncak di TikTok Ads",
+   "unit": "peak ROAS di TikTok Ads",
    "tag": "Skincare Ibu & Bayi",
-   "title": "ROAS puncak ~6x",
-   "desc": "Mengembangkan TikTok Ads sebagai channel penjualan baru selama puncak Ramadan–Lebaran dengan 2.500+ produk terjual."
+   "title": "Peak ROAS ~6x",
+   "desc": "Membuka TikTok Ads sebagai sales channel baru saat Ramadan–Lebaran, dengan 2.500+ produk terjual."
   },
   {
-   "big": "Rp 1,2 M",
-   "unit": "dikelola, QLR 40–50%",
+   "big": "Rp1,2 M",
+   "unit": "ad spend, QLR 40–50%",
    "tag": "Marketplace Otomotif",
-   "title": "Rp 1,2 M dikelola, QLR 40–50%",
-   "desc": "Membangun model akuisisi ganda B2B/B2C di Meta & Google untuk menyeimbangkan permintaan dan pasokan kendaraan."
+   "title": "Rp1,2 M ad spend, QLR 40–50%",
+   "desc": "Membangun dual acquisition B2B/B2C di Meta & Google untuk menyeimbangkan demand dan supply kendaraan."
   }
  ],
  "slides": [
   {
    "word": "Leads.",
-   "sub": "7.000+ leads untuk brand business coaching."
+   "sub": "Calon pelanggan yang siap dihubungi."
   },
   {
-   "word": "Penjualan.",
-   "sub": "2.500+ produk terjual dalam satu musim Ramadan–Lebaran."
+   "word": "Sales.",
+   "sub": "Ads dan content yang mendorong pembelian."
   },
   {
-   "word": "Jangkauan.",
-   "sub": "15 jt+ impresi pencarian dari SEO & pencarian AI."
+   "word": "Reach.",
+   "sub": "Brand Anda muncul di Google dan jawaban AI."
   },
   {
    "word": "ROI.",
-   "sub": "Rp 3,9 M+ dana iklan dikelola dengan fokus pada imbal hasil."
+   "sub": "Tiap rupiah ad spend dipantau hasilnya."
   }
  ],
  "impacts": [
   {
-   "name": "Iklan Berbayar",
-   "desc": "Meta, Google, TikTok & LinkedIn Ads, dana hingga Rp 500 jt/bulan.",
+   "name": "Paid Ads",
+   "desc": "Meta, Google, TikTok & LinkedIn Ads, ad spend hingga Rp500 jt/bulan.",
    "title": "CPA turun hingga",
    "cap": "untuk brand business coaching di Meta Ads"
   },
   {
    "name": "SEO, AEO & GEO",
    "desc": "Ranking di Google dan dikutip ChatGPT, Perplexity & AI Overviews.",
-   "title": "Impresi pencarian",
+   "title": "Search impressions",
    "suffix": " jt+",
-   "cap": "dari pekerjaan SEO & pencarian AI"
+   "cap": "dari SEO & AI search"
   },
   {
-   "name": "Sosial & Konten",
-   "desc": "Strategi, banner & video pendek untuk Instagram, TikTok & LinkedIn.",
-   "title": "ROAS puncak",
+   "name": "Social & Content",
+   "desc": "Strategi, banner & short-form video untuk Instagram, TikTok & LinkedIn.",
+   "title": "Peak ROAS",
    "cap": "di TikTok Ads saat Ramadan–Lebaran"
   },
   {
    "name": "Web & AI",
-   "desc": "Website WordPress cepat, agen AI WhatsApp, otomasi n8n & aplikasi custom.",
+   "desc": "Website WordPress cepat, AI agent WhatsApp, automation n8n & custom apps.",
    "title": "Proyek selesai",
-   "cap": "website, kampanye & otomasi yang sudah berjalan"
+   "cap": "website, campaign & automation yang sudah berjalan"
   }
  ],
  "engage": [
-  "Proyek dengan ruang lingkup tetap seperti website baru, landing page, atau otomasi AI, dengan timeline dan hasil kerja yang jelas.",
-  "Pengelolaan iklan, SEO, dan media sosial secara berkelanjutan, dengan laporan bulanan dan optimasi terus-menerus.",
-  "Review menyeluruh dari ahli untuk kampanye, website, atau visibilitas pencarian Anda, plus rencana aksi berdasarkan prioritas."
+  "Proyek dengan scope tetap seperti website baru, landing page, atau AI automation, dengan timeline dan deliverable yang jelas.",
+  "Pengelolaan ads, SEO, dan social media secara berkelanjutan, dengan laporan bulanan dan optimasi rutin.",
+  "Review menyeluruh untuk campaign, website, atau search visibility Anda, plus action plan sesuai prioritas."
  ],
  "stats": [
   {
-   "prefix": "Rp ",
+   "prefix": "Rp",
    "suffix": " M+",
    "decimals": 1
   },
@@ -204,7 +203,7 @@ const I18N_ID = {
   },
   {},
   {
-   "suffix": "+ thn"
+   "suffix": "+ tahun"
   },
   {}
  ],

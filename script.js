@@ -39,7 +39,7 @@ $$("a", nav).forEach((a) =>
 );
 
 /* Active nav link on scroll */
-const sections = ["services", "results", "about", "contact"].map((id) => document.getElementById(id));
+const sections = ["services", "about", "contact"].map((id) => document.getElementById(id));
 const navObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((e) => {
@@ -52,7 +52,7 @@ const navObserver = new IntersectionObserver(
 sections.forEach((s) => navObserver.observe(s));
 
 /* Headline word rotator */
-const rotatorWords = ["Ads", "SEO", "Content", "AI"];
+const rotatorWords = ["Ads", "SEO", "Content"];
 const rotator = $("#rotator");
 let rotIndex = 0;
 if (!reduceMotion) {
@@ -83,7 +83,7 @@ const bars = (hs) =>
     .map((h, i) => `<rect x="${i * 34 + 4}" y="${70 - h}" width="22" height="${h}" rx="5" style="animation-delay:${i * 0.08}s"/>`)
     .join("")}</svg>`;
 const stories = [
-  { g: "linear-gradient(150deg,#2a8466,#0d3a2b)", icon: "health", big: "5.34M", unit: "search impressions", chart: line("0,62 30,58 60,52 90,44 120,36 150,22 200,6"), tag: "Healthcare · Medical Lab", title: "5.34M impressions, 62k clicks", desc: "Built an organic foundation that turned the clinic into a top AI-recommended source for health queries in 6 months." },
+  { g: "linear-gradient(150deg,#2a8466,#0d3a2b)", icon: "health", big: "5.34M", unit: "search impressions", chart: line("0,62 30,58 60,52 90,44 120,36 150,22 200,6"), tag: "Healthcare · Medical Lab", title: "5.34M impressions, 62k clicks", desc: "Built an organic foundation that turned the lab into a top AI-recommended source for health queries in 6 months." },
   { g: "linear-gradient(150deg,#3a3d37,#111310)", icon: "target", big: "7,000+", unit: "leads, CPA cut ~51%", chart: bars([62, 54, 46, 38, 31, 26]), tag: "Business Coaching", title: "7,000+ leads, CPA cut ~51%", desc: "Segmented acquisition across Rp 2.5B in managed Meta spend while steadily lowering cost per registrant." },
   { g: "linear-gradient(150deg,#ddb06f,#a8742f)", icon: "drop", big: "~6x", unit: "peak ROAS on TikTok Ads", chart: line("0,62 40,58 80,52 105,34 128,6 150,36 200,46"), tag: "Mom & Baby Skincare", title: "~6x peak ROAS", desc: "Scaled TikTok Ads as a new sales channel through the Ramadan–Lebaran peak with 2,500+ products sold." },
   { g: "linear-gradient(150deg,#86a995,#3d6b57)", icon: "car", big: "Rp 1.2B", unit: "managed, 40–50% QLR", chart: bars([22, 32, 40, 50, 58, 66]), tag: "Automotive Marketplace", title: "Rp 1.2B managed, 40–50% QLR", desc: "Built a dual B2B/B2C acquisition model across Meta & Google, balancing vehicle demand and supply." },
@@ -416,7 +416,7 @@ const applyLang = (next) => {
   $$(".pill", pills).forEach((p, i) => (p.innerHTML = pillHTML(i)));
   setImpact(curImpact);
   engageDesc.textContent = engageTxt(curEngage);
-  $("#homePosts").innerHTML = CONTENT.posts.slice(0, 3).map((p) => CR.postCard(p, lang, "")).join("");
+  if ($("#homePosts")) $("#homePosts").innerHTML = CONTENT.posts.slice(0, 3).map((p) => CR.postCard(p, lang, "")).join("");
   if (statsDone) $$("[data-count]").forEach((el) => {
     const f = statFormat(el);
     el.textContent = f.prefix + fmt(f.to, f.decimals) + f.suffix;
