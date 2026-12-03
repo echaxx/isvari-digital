@@ -77,7 +77,7 @@ const I18N_ID = {
   "ch.ai": "AI Automation",
   "form.submit": "Kirim &amp; Jadwalkan Konsultasi",
   "form.thanks": "Terima kasih!",
-  "form.donep": "Aplikasi email Anda sedang terbuka dengan pesan untuk hello@isvari.digital. Kami biasanya membalas dengan cepat.",
+  "form.donep": "Pesan Anda sudah kami terima. Kami akan segera membalas.",
   "form.again": "Kirim lagi",
   "hero.end": "Hasil.",
   "marquee.more": "&amp; banyak lagi",

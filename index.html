@@ -236,13 +236,14 @@
           <label><span>Email</span><input name="email" type="email" placeholder="you@company.com" data-i18n-ph="ph.email" required /></label>
         </div>
         <label><span data-i18n="form.goals">Tell us about your goals</span><textarea name="message" rows="3" placeholder="e.g. more qualified leads for our clinic" data-i18n-ph="ph.goals"></textarea></label>
+        <input class="form__hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="form__error" id="formError" role="alert"></p>
         <button type="submit" class="btn btn--gold btn--block" data-i18n="form.submit">Send &amp; Book Consultation</button>
       </div>
       <div class="form__done" id="formDone" hidden>
         <span class="form__check">✓</span>
         <h3 data-i18n="form.thanks">Thank you!</h3>
-        <p data-i18n="form.donep">Your email app is opening with your message to hello@isvari.digital. We usually respond fast.</p>
+        <p data-i18n="form.donep">We've received your message and will reply soon.</p>
         <button type="button" class="btn btn--dark btn--sm" id="formReset" data-i18n="form.again">Send another</button>
       </div>
     </form>

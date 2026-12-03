@@ -302,7 +302,8 @@ $$(".etab").forEach((t) =>
   })
 );
 
-/* Contact form */
+/* Contact form: leads go to the "Lead Form" tab of the master Google Sheet (Apps Script web app) */
+const LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbw81OaKGY5SMJiCk3pllUNe_wmLSLKQP-MI-cVEGeR3KfI9pHN03ZLSrZ3NGS5wS0A2Zw/exec";
 const form = $("#form");
 let service = "Paid Ads";
 $$("#choice button").forEach((b) =>
@@ -324,11 +325,22 @@ form.addEventListener("submit", (e) => {
   }
   err.textContent = "";
   service = $("#choice button.active").textContent;
-  const subject = encodeURIComponent(`${msg("subject")}${service}`);
-  const body = encodeURIComponent(`${msg("name")}: ${name}\nEmail: ${email}\n${msg("service")}: ${service}\n\n${form.message.value}`);
-  window.location.href = `mailto:hello@isvari.digital?subject=${subject}&body=${body}`;
-  $("#formFields").hidden = true;
-  $("#formDone").hidden = false;
+  const submit = form.querySelector('button[type="submit"]');
+  submit.disabled = true;
+  const data = new URLSearchParams({ name, email, service, message: form.message.value.trim(), lang, page: location.href, website: form.website.value });
+  const done = () => {
+    submit.disabled = false;
+    $("#formFields").hidden = true;
+    $("#formDone").hidden = false;
+  };
+  fetch(LEAD_FORM_URL, { method: "POST", mode: "no-cors", redirect: "manual", body: data })
+    .then(done)
+    .catch(() => {
+      const subject = encodeURIComponent(`${msg("subject")}${service}`);
+      const body = encodeURIComponent(`${msg("name")}: ${name}\nEmail: ${email}\n${msg("service")}: ${service}\n\n${form.message.value}`);
+      window.location.href = `mailto:hello@isvari.digital?subject=${subject}&body=${body}`;
+      done();
+    });
 });
 $("#formReset").addEventListener("click", () => {
   form.reset();
