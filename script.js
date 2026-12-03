@@ -333,7 +333,8 @@ form.addEventListener("submit", (e) => {
     $("#formFields").hidden = true;
     $("#formDone").hidden = false;
   };
-  fetch(LEAD_FORM_URL, { method: "POST", mode: "no-cors", redirect: "manual", body: data })
+  if (navigator.sendBeacon && navigator.sendBeacon(LEAD_FORM_URL, data)) return done();
+  fetch(LEAD_FORM_URL, { method: "POST", mode: "no-cors", body: data })
     .then(done)
     .catch(() => {
       const subject = encodeURIComponent(`${msg("subject")}${service}`);
