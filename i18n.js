@@ -21,7 +21,6 @@ const I18N_ID = {
   "stat.1": "Ad spend dikelola",
   "stat.2": "Search impressions",
   "stat.3": "Peak ROAS",
-  "stat.4": "Pengalaman gabungan",
   "stat.5": "Proyek selesai",
   "marquee.label": "Brand yang pernah kami bantu meraih hasil",
   "svc.kicker": "Layanan kami",
@@ -202,9 +201,6 @@ const I18N_ID = {
    "suffix": " jt+"
   },
   {},
-  {
-   "suffix": "+ tahun"
-  },
   {}
  ],
  "msg": {
