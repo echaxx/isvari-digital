@@ -200,8 +200,8 @@ const SITE = {
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const params = new URLSearchParams(location.search);
-let lang = params.get("lang") || localStorage.getItem("isvari-lang") || "id";
-if (!["id", "en"].includes(lang)) lang = "id";
+let lang = params.get("lang") || localStorage.getItem("isvari-language") || "en";
+if (!["id", "en"].includes(lang)) lang = "en";
 const tt = (k) => SITE[k][lang === "id" ? 0 : 1];
 const tr = (o) => CR.t(o, lang);
 const hooks = [];
@@ -414,7 +414,7 @@ const pages = {
 /* Language switcher */
 const applyLang = (next) => {
   lang = next;
-  localStorage.setItem("isvari-lang", lang);
+  localStorage.setItem("isvari-language", lang);
   document.documentElement.lang = lang;
   $$("[data-t]").forEach((el) => (el.innerHTML = tt(el.dataset.t)));
   $$("[data-t-ph]").forEach((el) => el.setAttribute("placeholder", tt(el.dataset.tPh)));

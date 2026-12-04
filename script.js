@@ -2,11 +2,11 @@ const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* Language (Indonesian default, English second) */
+/* Language (English default, Indonesian second) */
 const ID = I18N_ID;
 const LANGS = ["id", "en"];
-let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("isvari-lang") || "id";
-if (!LANGS.includes(lang)) lang = "id";
+let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("isvari-language") || "en";
+if (!LANGS.includes(lang)) lang = "en";
 const EN_MSG = { saved: "\u2665 Saved: ", removed: "Removed from saved results", show: "Show result: ", err: "Please enter your name and a valid email.", subject: "Free consultation: ", name: "Name", service: "Service" };
 const pick = (en, key, i) => (lang === "id" ? { ...en, ...ID[key][i] } : en);
 const msg = (k) => (lang === "id" ? ID.msg : EN_MSG)[k];
@@ -397,7 +397,7 @@ const enMeta = { title: document.title, desc: $('meta[name="description"]').cont
 
 const applyLang = (next) => {
   lang = next;
-  localStorage.setItem("isvari-lang", lang);
+  localStorage.setItem("isvari-language", lang);
   document.documentElement.lang = lang;
   const isId = lang === "id";
   $$("[data-i18n]").forEach((el) => {
