@@ -173,6 +173,8 @@ document.getElementById("srvSelectCta").addEventListener("click", () => {
     chip.classList.toggle("selected", chip.dataset.topic === currentSrv);
   });
   document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  const nameInput = document.querySelector('#leadForm input[name="name"]');
+  if (nameInput) nameInput.focus({ preventScroll: true });
 });
 
 // 6. Interactive 4-Layer Isometric Process
