@@ -722,6 +722,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   transition: fill 0.3s ease, stroke 0.3s ease;
 }
 .iso-layer:hover { transform: translateY(-4px); }
+.iso-layer:focus-visible { outline: none; }
+.iso-layer:focus-visible polygon.main-plane { stroke: #ffffff; stroke-width: 2; }
 .iso-layer.active { transform: translateY(-6px); }
 .iso-layer.active polygon.main-plane {
   fill: url(#wIsoGlow);

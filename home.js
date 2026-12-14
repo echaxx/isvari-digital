@@ -187,11 +187,23 @@ function renderIso() {
   const d = isoData[currentIso];
   document.getElementById("isoTitle").textContent = currentLang === "en" ? d.enT : d.idT;
   document.getElementById("isoDesc").textContent = currentLang === "en" ? d.enD : d.idD;
-  document.querySelectorAll(".iso-layer").forEach(l => l.classList.toggle("active", Number(l.dataset.iso) === currentIso));
+  document.querySelectorAll(".iso-layer").forEach(l => {
+    const active = Number(l.dataset.iso) === currentIso;
+    l.classList.toggle("active", active);
+    l.setAttribute("aria-pressed", String(active));
+  });
 }
 document.querySelectorAll(".iso-layer").forEach(l => {
-  l.addEventListener("mouseenter", () => { currentIso = Number(l.dataset.iso); renderIso(); });
-  l.addEventListener("click", () => { currentIso = Number(l.dataset.iso); renderIso(); });
+  const activate = () => { currentIso = Number(l.dataset.iso); renderIso(); };
+  l.addEventListener("mouseenter", activate);
+  l.addEventListener("click", activate);
+  l.addEventListener("focus", activate);
+  l.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      activate();
+    }
+  });
 });
 
 // 7. Language Switcher
