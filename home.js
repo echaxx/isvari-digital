@@ -326,7 +326,7 @@ form.addEventListener("submit", e => {
   formErr.textContent = "";
 
   const selectedTopics = [...document.querySelectorAll(".topic-chip.selected")].map(c => c.textContent.trim());
-  const service = selectedTopics.length ? selectedTopics.join(", ") : "Paid Ads";
+  const service = selectedTopics.length ? selectedTopics.join(", ") : "General";
   const fullMessage = brand ? `Brand: ${brand}\n${rawMsg}` : rawMsg;
 
   const submitBtn = form.querySelector('button[type="submit"]');
